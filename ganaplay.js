@@ -100,6 +100,6 @@ export async function obtenerCuotasFiltradas({
     }
   }
 
-  qualifying.sort((a, b) => a.event_date.localeCompare(b.event_date));
+  qualifying.sort((a, b) => a.event_date.localeCompare(b.event_date)); 
   return qualifying;
 }
